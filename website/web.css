@@ -117,6 +117,13 @@ background-color: white;
     transform: translate(-93%);
 }
 }
+.products-section{
+    margin-top:20px;
+    background-color:wheat;
+    border:2px solid black;
+    border-radius:10px;
+    padding:20px;
+}
 #h2{
     display: inline-block;
     box-sizing: border-box;
@@ -163,6 +170,13 @@ background-color: white;
     color: white;
     font-style:italic;
 }
+.sells-section{
+     margin-top:20px;
+    background-color:skyblue;
+    border:2px solid black;
+    border-radius:10px;
+    padding:20px;
+}
 .sells{
     margin-top: 10px;
     border: 2px solid black;
@@ -188,8 +202,12 @@ background-color: white;
     width: 220px;
     object-fit: contain;
 }
-#h2{
-    font-family: Arial, Helvetica, sans-serif;
+.mobiles-section{
+      margin-top:20px;
+    background-color:darkgray;
+    border:2px solid black;
+    border-radius:10px;
+    padding:20px;
 }
 #mob{
      display: inline-block;
@@ -200,6 +218,7 @@ background-color: white;
     color: white;
     font-style:italic;
 }
+
 .mobiles{
      margin-top: 10px;
     border: 2px solid black;
